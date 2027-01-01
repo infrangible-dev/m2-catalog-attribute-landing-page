@@ -1,0 +1,21 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * @author      Andreas Knollmann
+ * @copyright   Copyright (c) 2014-2026 Softwareentwicklung Andreas Knollmann
+ * @license     http://www.opensource.org/licenses/mit-license.php MIT
+ */
+
+use Magento\Framework\View\Element\Template;
+
+/**
+ * Adds the script of the filters with swatches, which Hyvä 1.3 and 1.4 only have in the theme for a strict CSP.
+ *
+ * @var Template $block
+ */
+
+$templateFile = $block->getTemplateFile('Magento_Swatches::product/js/layered-swatch.phtml');
+?>
+<?= /* @noEscape */ $templateFile ? $block->fetchView($templateFile) : '' ?>

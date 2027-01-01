@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.1.0
+
+### Added
+
+- Hyvä themes show the landing pages and landing groups like their categories.
+
+### Fixed
+
+- With Infrangible Catalog Filter Advanced, the filter of the attribute of the page was offered again if it allows
+  several values.
+
 ## 3.0.2
 
 ### Changed

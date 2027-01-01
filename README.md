@@ -44,6 +44,17 @@ Stores > Configuration > Infrangible Solutions > Attribute Landing Page:
 - Image Position: where the image of a page is shown (before the headline, the description, the CMS block or the
   product list)
 
+## Hyvä
+
+Hyvä themes are supported without another module: landing pages and landing groups look like the categories of Hyvä.
+
+The styles are part of the styles of the theme, which have to be generated again after the installation:
+
+```bash
+bin/magento hyva:config:generate
+cd app/design/frontend/<Vendor>/<theme>/web/tailwind && npm run build
+```
+
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.6 or newer, with OpenSearch or Elasticsearch
